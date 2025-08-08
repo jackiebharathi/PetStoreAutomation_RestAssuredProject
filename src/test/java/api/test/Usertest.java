@@ -20,7 +20,7 @@ public class Usertest {
 		f=new Faker();
 		userpayload =  new User();
 		
-		userpayload.setId(f.idNumber().hashCode());
+		userpayload.setId(5);
 		String fname=f.name().firstName();
 		String lname=f.name().lastName();
 		userpayload.setUsername(fname+lname);
